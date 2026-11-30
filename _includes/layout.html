@@ -159,8 +159,10 @@
     </div>
   </header>
 
-  <div
-    class="fixed flex gap-8 items-center justify-center bg-primary-one text-neutral-one px-4 py-3 z-9 top-0 translate-y-19.75 opacity-85 transition-transform duration-750 ease-out">
+  <input type="checkbox" id="close-banner" class="peer sr-only" />
+
+  <div role="region" aria-label="Surveys announcement"
+    class="peer-checked:hidden fixed w-full flex gap-8 items-center justify-center bg-primary-one text-neutral-one px-4 py-3 z-9 top-0 translate-y-19.75 opacity-85 transition-transform duration-750 ease-out">
     <p>Support our research by taking a survey! <a
         class="underline text-neutral-one transition-colors duration-300 ease-in-out hover:text-primary-five"
         href="https://tinyurl.com/IntDesStudentSurvey" target="_blank">Student</a>, <a
@@ -169,11 +171,11 @@
       <a class="underline text-neutral-one transition-colors duration-300 ease-in-out hover:text-primary-five"
         href="https://tinyurl.com/2026ConsumerSurvey" target="_blank">Consumer</a>
     </p>
-    <button type="button" class="btn btn-icon btn-icon-lg" aria-label="close banner">
+    <label for="close-banner" type="button" tabindex="0" class="btn btn-icon btn-icon-lg" aria-label="Close banner">
       <svg class="icon-xs" aria-hidden="true">
         <use href="/assets/sprites/solid.svg#x"></use>
       </svg>
-    </button>
+    </label>
   </div>
 
   <main class="flex flex-col gap-31" id="main-content">
