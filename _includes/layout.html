@@ -160,12 +160,11 @@
   </header>
 
 
-  <div class="w-full">
-    <input type="checkbox" id="close-banner" class="peer sr-only" />
+  <div class="w-full relative">
     <div role="region" aria-label="Surveys announcement"
-      class="relative w-full top-21 grid grid-rows-[1fr] justify-center starting:grid-rows-[0fr] peer-checked:grid-rows-[0fr] transition-[grid-template-rows] duration-500 delay-300 ease-out z-9 peer-focus-visible:[&_label]:ring-2 peer-focus-visible:[&_label]:ring-neutral-one xxl:fixed xxl:top-19.75">
-      <div class="overflow-hidden">
-        <div class="flex px-4 py-3 bg-primary-one opacity-85 gap-8 text-neutral-one">
+      class="relative w-full top-21 grid grid-rows-[1fr] has-[#close-banner:checked]:grid-rows-[0fr] transition-[grid-template-rows] duration-500 delay-300 ease-out z-9 xxl:fixed xxl:top-19.75 xxl:left-0">
+      <div class="overflow-hidden w-full">
+        <div class="flex w-full items-center justify-center px-4 py-3 bg-primary-one opacity-85 gap-8 text-neutral-one">
           <div class="flex flex-col gap-1 items-center justify-center xxl:flex-row xxl:gap-8">
             <p class="text-center md:text-xl">Take a survey & support our research!</p>
             <div class="flex flex-col gap-5 md:text-xl md:flex-row">
@@ -177,13 +176,16 @@
                 href="https://tinyurl.com/2026ConsumerSurvey" target="_blank">Consumer survey</a>
             </div>
           </div>
-          <label for="close-banner"
-            class="btn btn-icon btn-icon-lg cursor-pointer focus-visible:outline-neutral-one select-none"
-            aria-label="Close banner" tabindex="0">
-            <svg class="icon-xs" aria-hidden="true">
-              <use href="/assets/sprites/solid.svg#x"></use>
-            </svg>
-          </label>
+          <div class="relative inline-flex items-center justify-center">
+            <input type="checkbox" id="close-banner" aria-label="Close banner"
+              class="peer absolute inset-0 w-full h-full opacity-0 cursor-pointer m-0" />
+            <label for="close-banner"
+              class="btn btn-icon btn-icon-lg pointer-events-none select-none peer-focus-visible:ring-2 peer-focus-visible:ring-neutral-one peer-focus-visible:outline-neutral-one">
+              <svg class="icon-xs" aria-hidden="true">
+                <use href="/assets/sprites/solid.svg#x"></use>
+              </svg>
+            </label>
+          </div>
         </div>
       </div>
     </div>
